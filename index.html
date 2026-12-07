@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Mindanao - Explore top 20 tourist spots, local food specialties, and cultural traditions of Mindanao, Philippines.">
+    <meta name="keywords" content="top tourist spots in Mindanao, Mindanao local food, Mindanao culture, travel Philippines">
+    <title>Discover Mindanao | Places, Flavors & Traditions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome para sa mga icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">🌴 Discover Mindanao</div>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="spots.html">Tourist Spots</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="culture.html">Culture</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <input type="text" id="searchBar" placeholder="🔍 Search..." class="search-bar">
+        </nav>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KDLMHQSQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <img src="images/banner.png" alt="Discover Mindanao Banner" class="hero-banner-img">
+    </section>
+
+    <!-- BAGONG DAGDAG: Search Results Container sa Home Page -->
+    <section id="searchResultsContainer" class="content" style="display: none; margin-top: 30px;">
+        <h2>Search Results</h2>
+        <div id="searchResultsGrid" class="card-grid">
+            <!-- Lalabas dito ang mga resulta -->
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <h2>Welcome to Mindanao</h2>
+        <p>Mindanao is the second-largest island in the Philippines, home to stunning beaches, majestic mountains, rich cultural heritage, and mouth-watering cuisine. Discover the top 20 tourist spots, local food specialties, and cultural customs of this beautiful region.</p>
+    </section>
+
+    <!-- Featured Spots -->
+    <section class="featured">
+        <h2>Featured Tourist Spots</h2>
+        <div class="card-grid">
+            <div class="card">
+                <img src="images/siargao.jpg" alt="Siargao Island">
+                <h3>Siargao Island</h3>
+                <p>Surfing capital of the Philippines.</p>
+            </div>
+            <div class="card">
+                <img src="images/pearl.jpg" alt="Pearl Farm Beach Resort">
+                <h3>Pearl Farm Beach Resort</h3>
+                <p>Luxury beach resort in Davao.</p>
+            </div>
+            <div class="card">
+                <img src="images/holon.jpg" alt="Lake Holon">
+                <h3>Lake Holon</h3>
+                <p>Crystal-clear crater lake in South Cotabato.</p>
+            </div>
+            <div class="card">
+                <img src="images/dahilayan.webp" alt="Dahilayan Adventure Park">
+                <h3>Dahilayan Adventure Park</h3>
+                <p>Adventure and nature in Bukidnon.</p>
+            </div>
+        </div>
+        <a href="spots.html" class="btn">View All 20 Spots</a>
+    </section>
+
+    <!-- Visitor Counter -->
+    <section class="visitor-counter">
+        <h2>Visitors</h2>
+        <p>You are visitor number: <span id="visitorCount">0</span></p>
+        <p>Today's visits: <span id="todayCount">0</span></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Discover Mindanao. Geraldine Ortega.</p>
+        
+        <!-- Naka-center na Icons -->
+        <div class="footer-icons">
+            <a href="https://www.facebook.com/share/1PfxRKYhj1/" target="_blank" rel="noopener noreferrer" title="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/krzyazy" target="_blank" rel="noopener noreferrer" title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="tel:+639946771809" title="Call Us">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
